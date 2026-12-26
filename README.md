@@ -8,28 +8,80 @@ pages. What fits your limits they can do alone. Everything else comes to you as 
 ## Tech stack
 
 **Frontend**, in `frontend/`
+### Frontend
 
 <table>
   <tr>
-    <td align="center" valign="top" width="110"><a href="https://nextjs.org"><img src="docs/logos/nextjs.svg" width="56" height="56" alt="" /></a><br /><b>Next.js</b><br />16</td>
-    <td align="center" valign="top" width="110"><a href="https://react.dev"><img src="docs/logos/react.svg" width="56" height="56" alt="" /></a><br /><b>React</b><br />19</td>
-    <td align="center" valign="top" width="110"><a href="https://www.typescriptlang.org"><img src="docs/logos/typescript.svg" width="56" height="56" alt="" /></a><br /><b>TypeScript</b><br />5</td>
-    <td align="center" valign="top" width="110"><a href="https://tanstack.com/query"><img src="docs/logos/tanstack-query.svg" width="56" height="56" alt="" /></a><br /><b>TanStack Query</b><br />5</td>
-    <td align="center" valign="top" width="110"><a href="https://ui.shadcn.com"><img src="docs/logos/shadcn-ui.svg" width="56" height="56" alt="" /></a><br /><b>shadcn/ui</b><br />components</td>
-    <td align="center" valign="top" width="110"><a href="https://tailwindcss.com"><img src="docs/logos/tailwind-css.svg" width="56" height="56" alt="" /></a><br /><b>Tailwind CSS</b><br />4</td>
-    <td align="center" valign="top" width="110"><a href="https://recharts.org"><img src="docs/logos/recharts.svg" width="56" height="56" alt="" /></a><br /><b>Recharts</b><br />3</td>
+    <td align="center" width="140">
+      <a href="https://nextjs.org"><img src="docs/logos/nextjs.svg" width="44" height="44" alt="Next.js" /></a><br />
+      <strong>Next.js</strong><br />
+      <sub><code>16</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://react.dev"><img src="docs/logos/react.svg" width="44" height="44" alt="React" /></a><br />
+      <strong>React</strong><br />
+      <sub><code>19</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://www.typescriptlang.org"><img src="docs/logos/typescript.svg" width="44" height="44" alt="TypeScript" /></a><br />
+      <strong>TypeScript</strong><br />
+      <sub><code>5</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://tanstack.com/query"><img src="docs/logos/tanstack-query.svg" width="44" height="44" alt="TanStack Query" /></a><br />
+      <strong>TanStack Query</strong><br />
+      <sub><code>5</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://ui.shadcn.com"><img src="docs/logos/shadcn-ui.svg" width="44" height="44" alt="shadcn/ui" /></a><br />
+      <strong>shadcn/ui</strong><br />
+      <sub><code>components</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://tailwindcss.com"><img src="docs/logos/tailwind-css.svg" width="44" height="44" alt="Tailwind CSS" /></a><br />
+      <strong>Tailwind CSS</strong><br />
+      <sub><code>4</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://recharts.org"><img src="docs/logos/recharts.svg" width="44" height="44" alt="Recharts" /></a><br />
+      <strong>Recharts</strong><br />
+      <sub><code>3</code></sub>
+    </td>
+    <td align="center" width="140"></td>
   </tr>
 </table>
 
-**Backend**, in `backend/`
+### Backend (`backend/`)
 
 <table>
   <tr>
-    <td align="center" valign="top" width="110"><a href="https://www.rust-lang.org"><img src="docs/logos/rust.svg" width="56" height="56" alt="" /></a><br /><b>Rust</b><br />2024 edition</td>
-    <td align="center" valign="top" width="110"><a href="https://github.com/tokio-rs/axum"><img src="docs/logos/axum.svg" width="56" height="56" alt="" /></a><br /><b>Axum</b><br />0.8</td>
-    <td align="center" valign="top" width="110"><a href="https://www.sea-ql.org/SeaORM/"><img src="docs/logos/seaorm.svg" width="56" height="56" alt="" /></a><br /><b>SeaORM</b><br />2</td>
-    <td align="center" valign="top" width="110"><a href="https://www.postgresql.org"><img src="docs/logos/postgresql.svg" width="56" height="56" alt="" /></a><br /><b>PostgreSQL</b><br />17</td>
-    <td align="center" valign="top" width="110"><a href="https://www.docker.com"><img src="docs/logos/docker.svg" width="56" height="56" alt="" /></a><br /><b>Docker</b><br />Compose</td>
+    <td align="center" width="140">
+      <a href="https://www.rust-lang.org"><img src="docs/logos/rust.svg" width="44" height="44" alt="Rust" /></a><br />
+      <strong>Rust</strong><br />
+      <sub><code>2024 edition</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://github.com/tokio-rs/axum"><img src="docs/logos/axum.svg" width="44" height="44" alt="Axum" /></a><br />
+      <strong>Axum</strong><br />
+      <sub><code>0.8</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://www.sea-ql.org/SeaORM/"><img src="docs/logos/seaorm.svg" width="44" height="44" alt="SeaORM" /></a><br />
+      <strong>SeaORM</strong><br />
+      <sub><code>2</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://www.postgresql.org"><img src="docs/logos/postgresql.svg" width="44" height="44" alt="PostgreSQL" /></a><br />
+      <strong>PostgreSQL</strong><br />
+      <sub><code>17</code></sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://www.docker.com"><img src="docs/logos/docker.svg" width="44" height="44" alt="Docker" /></a><br />
+      <strong>Docker</strong><br />
+      <sub><code>Compose</code></sub>
+    </td>
   </tr>
 </table>
 
