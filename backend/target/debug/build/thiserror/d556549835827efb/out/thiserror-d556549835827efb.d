@@ -1,0 +1,14 @@
+/Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/d556549835827efb/out/thiserror-d556549835827efb.d: /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/lib.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/aserror.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/display.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/var.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/private.rs /Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/c0607ff1a37bd005/out/private.rs
+
+/Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/d556549835827efb/out/libthiserror-d556549835827efb.rlib: /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/lib.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/aserror.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/display.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/var.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/private.rs /Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/c0607ff1a37bd005/out/private.rs
+
+/Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/d556549835827efb/out/libthiserror-d556549835827efb.rmeta: /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/lib.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/aserror.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/display.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/var.rs /Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/private.rs /Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/c0607ff1a37bd005/out/private.rs
+
+/Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/lib.rs:
+/Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/aserror.rs:
+/Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/display.rs:
+/Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/var.rs:
+/Users/m448/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.24/src/private.rs:
+/Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/c0607ff1a37bd005/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/m448/Desktop/rust-v1/countersign/backend/target/debug/build/thiserror/c0607ff1a37bd005/out
